@@ -4,3 +4,5 @@
 <br/>
 Per creare un branch seguire <a href="https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches">questa</a> guida (se ci saranno problemi verrà tradotta)
 </p>
+<p>Per effettuale la pull di un branch usare 
+ `git pull origin other-branch`</p>
